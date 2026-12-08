@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1139,
+  "structure": "umbrella",
+  "slug": "garagedoorrepairsaustralia-110",
+  "project": "garage-door-repair-services-beginner-guide-e9568e7f49d4febb9c6f",
+  "parent_t1_ref": "garagedoorrepairsaustralia-154",
+  "node_role": "feeder",
+  "money_target": "garagedoorrepairsaustralia.com.au",
+  "primary_kw": "garage door repair services beginner guide",
+  "intended_url": "https://sitesau.github.io/garagedoorrepairsaustralia-110/",
+  "tier": "T2",
+  "writeback_nonce": "fad865e30a867bf4",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/garage-door-repair-services-a5baa2c9c5a762086f86aac215a746a3b9f/",
+      "anchor": "https://aumedia.neocities.org/garage-door-repair-services-a5baa2c9c5a762086f86aac215a746a3b9f/",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "url"
+    }
+  ]
+}
